@@ -1,0 +1,24 @@
+{
+  "trained_on": "2026-12-05",
+  "dataset_csv": "complaints_labeled.csv",
+  "rows": {
+    "train": 216,
+    "validation": 27,
+    "test": 27
+  },
+  "selected_model": "TF-IDF + Logistic Regression",
+  "validation_macro_f1": {
+    "TF-IDF + Logistic Regression": 0.9576719576719577,
+    "TF-IDF + Linear SVM (calibrated)": 0.9576719576719577
+  },
+  "test_macro_f1_tfidf": 0.9663299663299663,
+  "test_macro_f1_arabert": null,
+  "labels": [
+    "Other",
+    "Road Damage",
+    "Street Lighting",
+    "Traffic Issues",
+    "Waste Accumulation",
+    "Water Problems"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "trained_on": "2026-12-05",
+  "dataset_csv": "priority_training.csv",
+  "rows": {
+    "train": 1050,
+    "validation": 225,
+    "test": 225
+  },
+  "selected_model": "Gradient Boosting",
+  "cross_validated_macro_f1": {
+    "Logistic Regression": 0.7767215371015644,
+    "Random Forest": 0.8669616917257817,
+    "Gradient Boosting": 0.9091397017618684
+  },
+  "test_macro_f1": 0.9137700534759358,
+  "within_one_level": 1.0
+}
